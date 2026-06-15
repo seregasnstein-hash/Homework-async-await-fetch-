@@ -1,0 +1,70 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Abhaya Libre", serif;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(458px, 1fr));
+  gap: 50px;
+}
+.cards__item {
+  width: 458px;
+  min-height: 500px;
+  background-color: #cfcfcf;
+  border-radius: 35px;
+  padding: 40px 10px 40px 40px;
+  font-size: 32px;
+  font-weight: 600;
+}
+.cards__title {
+  padding: 40px 0;
+  font-size: 36px;
+}
+.name {
+  font-weight: 600;
+}
+
+.phone {
+  padding-top: 20px;
+}
+.phone::before,
+  .email::before,
+  .website::before,
+  .company__name::before,
+  .location::before {
+  display: inline-block;
+  content: "";
+  width: 20px;
+  height: 20px;
+  background-image: url(../image/phone.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  margin-right: 10px;
+}
+.email::before {
+  background-image: url(../image/message.png);
+}
+.website::before {
+  background-image: url(../image/home.png);
+}
+.company__name::before {
+  background-image: url(../image/users.png);
+}
+.location::before {
+  background-image: url(../image/dot.png);
+}
+.text__light {
+  font-weight: lighter;
+  color: #272727;
+}
